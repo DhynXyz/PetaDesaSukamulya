@@ -1,0 +1,153 @@
+{
+  "type": "FeatureCollection",
+  "name": "fasilitas",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "nama": "Kantor Desa Sukamulya",
+        "kategori": "kantor_desa",
+        "dusun": "Dusun Krajan",
+        "deskripsi": "Pusat pelayanan administrasi dan pemerintahan Desa Sukamulya."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9266555717545089,-5.2901823942563082] }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "nama": "Masjid Jami Baitul Mutaqin",
+        "kategori": "masjid",
+        "dusun": "Dusun Hilir",
+        "deskripsi": "Masjid utama pekon sukamulya, pusat kegiatan keagamaan warga."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9266586303710938, -5.2889509201049796] }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "nama": "SDN Sukamulya 01",
+        "kategori": "sekolah",
+        "dusun": "Dusun Krajan",
+        "deskripsi": "Sekolah dasar negeri di pusat desa."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7180, -6.3200] }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "nama": "PAUD Melati",
+        "kategori": "sekolah",
+        "dusun": "Dusun Sawah",
+        "deskripsi": "Pendidikan anak usia dini untuk warga Dusun Sawah."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7275, -6.3210] }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "nama": "Puskesmas",
+        "kategori": "puskesmas",
+        "dusun": "Dusun Krajan",
+        "deskripsi": "Pelayanan kesehatan ibu dan anak."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9268045, -5.2902287] }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "nama": "Kantor KUA Sukamulya",
+        "kategori": "layanan_publik",
+        "dusun": "Dusun Hilir",
+        "deskripsi": "Kantor KUA untuk pelayanan pernikahan dan akte kelahiran."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9268045, -5.2905596] }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "nama": "Warung Bu Sari",
+        "kategori": "umkm",
+        "dusun": "Dusun Krajan",
+        "deskripsi": "Warung makan dan sembako harian."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7172, -6.3242] }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "nama": "Keripik Singkong Pak Udin",
+        "kategori": "umkm",
+        "dusun": "Dusun Sawah",
+        "deskripsi": "Produksi keripik singkong rumahan."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7290, -6.3245] }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "nama": "Toko Bangunan Berkah",
+        "kategori": "umkm",
+        "dusun": "Dusun Hilir",
+        "deskripsi": "Penyedia material bangunan lokal."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7240, -6.3315] }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "nama": "Lapangan Desa",
+        "kategori": "lapangan",
+        "dusun": "Dusun 2",
+        "deskripsi": "Lapangan serbaguna untuk olahraga dan acara desa."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9283294677733949, -5.2888536453247070] }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "nama": "TPU Sukamulya",
+        "kategori": "tpu",
+        "dusun": "3",
+        "deskripsi": "Tempat pemakaman umum desa."
+      },
+      "geometry": { "type": "Point", "coordinates": [104.9345186, -5.2846995] }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "nama": "Jembatan Cileuleuy",
+        "kategori": "jembatan",
+        "dusun": "Dusun Hilir",
+        "deskripsi": "Jembatan penghubung Krajan–Hilir."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7182, -6.3312] }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "nama": "Balai RW 02",
+        "kategori": "fasilitas_umum",
+        "dusun": "Dusun Sawah",
+        "deskripsi": "Balai pertemuan warga RW 02."
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7260, -6.3238] }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "name": "sungai",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": { "nama": "Sungai Cileuleuy" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [106.7100, -6.3195],
+          [106.7145, -6.3255],
+          [106.7180, -6.3310],
+          [106.7225, -6.3365],
+          [106.7270, -6.3415]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": { "nama": "Anak Sungai Sawah" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [106.7280, -6.3205],
+          [106.7250, -6.3250],
+          [106.7225, -6.3300],
+          [106.7200, -6.3340]
+        ]
+      }
+    }
+  ]
+}
